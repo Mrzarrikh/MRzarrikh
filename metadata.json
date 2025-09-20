@@ -1,0 +1,5 @@
+{
+  "name": "Culinary AI",
+  "description": "A smart kitchen assistant that helps you discover recipes based on the ingredients you have, complete with AI-powered dish visualization. Simply enter your ingredients and let AI be your sous-chef.",
+  "requestFramePermissions": []
+}
